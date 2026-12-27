@@ -4,23 +4,23 @@ This repository contains my weekly Python practicals, tutorials and exercises fo
 
 ## Weekly Practicals and What We Learn
 
-- **[Week 1 - Style Guides, Scripts and Imports](./week_01/)**: How to create well-written Python scripts and import libraries.
+- **[Week 1 - Style Guides, Scripts and Imports](./Week_01/)**: How to create well-written Python scripts and import libraries.
 
-- **[Week 2 - Working with NumPy](./week_02/)**: How to use NumPy arrays.
+- **[Week 2 - Working with NumPy](./Week_02/)**: How to use NumPy arrays.
 
-- **[Week 3 - Pandas and DataFrames](./week_03/)**: How to manipulate tabular data.
+- **[Week 3 - Pandas and DataFrames](./Week_03/)**: How to manipulate tabular data.
 
-- **[Week 4 - Measures of Central Tendency](./week_04/)**: How to compute and interpret mean, median and mode of data.
+- **[Week 4 - Measures of Central Tendency](./Week_04/)**: How to compute and interpret mean, median and mode of data.
 
-- **[Week 6 - Data Loading and Writing](./week_06/)**: How to read and write data to various files.
+- **[Week 6 - Data Loading and Writing](./Week_06/)**: How to read and write data to various files.
 
-- **[Week 7 - Data Preprocessing and Visualisation](./week_07/)**: Techniques used to prepare and explore data using various plots.
+- **[Week 7 - Data Preprocessing and Visualisation](./Week_07/)**: Techniques used to prepare and explore data using various plots.
 
-- **[Week 8 - Machine Learning in Python](./week_08/)**: Techniques used to train and evaluate machine learning models.
+- **[Week 8 - Machine Learning in Python](./Week_08/)**: Techniques used to train and evaluate machine learning models.
 
-- **[Week 9 - Model Serialisation and Packaging](./week_09/)**: How to save a machine learning model to be used later.
+- **[Week 9 - Model Serialisation and Packaging](./Week_09/)**: How to save a machine learning model to be used later.
 
-- **[Week 10 - Model Deployment with a GUI](./week_10/)** How to create a user interface to use the machine learning model via Gradio.
+- **[Week 10 - Model Deployment with a GUI](./Week_10/)** How to create a user interface to use the machine learning model via Gradio.
 
 ## Final Project - Financial Fraud Detection
 
