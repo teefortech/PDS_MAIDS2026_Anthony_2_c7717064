@@ -1,4 +1,4 @@
-# Programming Data Science Portfolio - MAIDS2026
+# Programming Data Science Portfolio - PDS_MAIDS2026_Anthony_c7717064
 
 This repository contains my weekly Python practicals, tutorials and exercises for Programming Data Science Module (PDS_MAIDS2026), as well as my current Financial Fraud Detection project as part of Assessment 1 task of the module.
 
