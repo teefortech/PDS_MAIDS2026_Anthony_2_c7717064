@@ -12,7 +12,7 @@ This repository contains my weekly Python practicals, tutorials and exercises fo
 
 - **[Week 4 - Measures of Central Tendency](./Week_04/)**: How to compute and interpret mean, median and mode of data.
 
-- **[Week 6 - Data Loading and Writing](./Week_06/)**: How to read and write data to various files.
+- **[Week 6 - Data Loading and Writing](./Week_06/)**: How to read data from files and write result to various files.
 
 - **[Week 7 - Data Preprocessing and Visualisation](./Week_07/)**: Techniques used to prepare and explore data using various plots.
 
@@ -20,13 +20,13 @@ This repository contains my weekly Python practicals, tutorials and exercises fo
 
 - **[Week 9 - Model Serialisation and Packaging](./Week_09/)**: How to save a machine learning model to be used later.
 
-- **[Week 10 - Model Deployment with a GUI](./Week_10/)** How to create a user interface to use the machine learning model via Gradio.
+- **[Week 10 - Model Deployment with a GUI](./Week_10/)** How to use Gradio to build a web interface for making predictions with a trained model.
 
 ## Final Project - Financial Fraud Detection
 
 ### Project Aim
 
-The objective is to train a machine learning model to predict fraudulent mobile money transactions.
+The objective is to train and evaluate a machine learning model that classifies mobile money transactions as fraudulent or non-fradulent.
 
 ### Dataset
 
