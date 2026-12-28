@@ -12,7 +12,7 @@ d = {
 df = pd.DataFrame(d)
 print(df.mean(numeric_only=True))
 
-# This section about calculating Mean and Median
+# This section is about calculating Mean and Median
 
 #Create a Dictionary of series
 d = {'Name':pd.Series(['Tom','James','Ricky','Vin','Steve','Smith','Jack',
