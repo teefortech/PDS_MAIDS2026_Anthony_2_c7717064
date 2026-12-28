@@ -26,7 +26,7 @@ This repository contains my weekly Python practicals, tutorials and exercises fo
 
 ### Project Aim
 
-The objective is to train and evaluate a machine learning model that classifies mobile money transactions as fraudulent or non-fradulent.
+The objective is to train and evaluate a machine learning model that predicts whether a mobile money transactions is fraudulent and displays the prediction result through a Gradio interface.
 
 ### Dataset
 
