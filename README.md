@@ -31,3 +31,11 @@ The objective is to train and evaluate a machine learning model that predicts wh
 ### Dataset
 
 The project will use Financial_Transactions.csv, supplied for Case Study 1. The dataset contains artificial mobile money transactions simulated with the use of ‘PaySim’. The columns present represent various types of transactions and amount and balance figures. ‘isFraud’ is the target column where 1 is indicative of fraud and 0 of legitimate transaction.
+
+### How to Run
+
+1. Clone or download this repository.
+2. Place the supplied 'Finacial_Transactions.csv' in the 'project' folder, beside 'train_model.py'.
+3. Open the terminal from the repository's top-level folder and run:
+
+   
