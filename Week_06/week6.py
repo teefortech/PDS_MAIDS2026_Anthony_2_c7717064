@@ -20,6 +20,7 @@ print(File_object.read())
 # Change directory: you can create a new folder inside your project directory.
 import os
 print(os.getcwd(),)
+os.makedirs("new_folder", exist_ok = True)
 os.chdir("new_folder")
 
 # Use pathlib (modern approach):
