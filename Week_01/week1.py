@@ -38,6 +38,7 @@ print(result)
 # Answer: No. Unclear variable names, poor formatting and the unused
 # parameter c make the code harder to understand and debug.
 
+# Task 3: Reformatting Code
 # Reformating the above code using ctrl + Alt + L
 def calc(a, b, c=[]):
     x = 0
@@ -48,7 +49,6 @@ def calc(a, b, c=[]):
             x = x - 1
     if b == True: print("Result is:", x)
     return x
-
 
 data = [1, 5, 12, 20, 3]
 result = calc(data, True)
@@ -70,7 +70,6 @@ def calculate_result(numbers, show_result=False):
         print("Result is:", total)
 
     return total
-
 
 # Calculate and display the result for the sample data.
 sample_numbers = [1, 5, 12, 20, 3]
@@ -96,11 +95,9 @@ def calculate_result(numbers, show_result=False):
 
     return total
 
-
 sample_numbers = [1, 5, 12, 20, 3]
 result = calculate_result(sample_numbers, show_result=True)
 print(result)
-
 
 # Reflection: What is one thing you learned about code quality today?
 # Meaningful names and clear formatting make code easier to understand,
@@ -109,24 +106,3 @@ print(result)
 # Reflection: Why might poor code affect data analysis results?
 # Unclear code can hide errors in calculations or data processing,
 # producing inaccurate results and misleading conclusions.
-
-
-# Tutorial : 1.2
-import pandas as pd
-import seaborn as sns
-iris = sns.load_dataset('iris')
-
-print(iris.shape)
-print(iris.columns)
-print(iris.dtypes)
-print(iris.info)
-
-# Task 4: Data Selection and Indexing
-# Select the first row
-print(iris.iloc[0])
-
-# Select rows 10 to 20
-print(iris.iloc[10:20])
-
-# Select two specific columns
-print(iris[['sepal_length', 'petal_length']])
